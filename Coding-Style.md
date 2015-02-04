@@ -11,7 +11,7 @@ Keep types, structures and routines unique to elm within the elm namespace
 Include guards
 
 Start withleading underscore to hint it is internal if it shows up in an IDE's autocomplete.
-_ELM_<module name>_<class>_H_
+\_ELM_\<module name>\_\<class\>\_H\_
 
 Repeat as comment in closing #endif
 
