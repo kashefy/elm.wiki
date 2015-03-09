@@ -7,4 +7,4 @@ Running any executable from this profile build generates a gmon.out file in your
 
 Generate a tab separated text file in which the timing info is parsed.
 
-gprof \<executable\> ./gmon.out > x.txt
+`gprof \<executable\> ./gmon.out > x.txt`
