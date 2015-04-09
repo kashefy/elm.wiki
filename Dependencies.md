@@ -41,6 +41,7 @@ Tested primarily with versions 1.46.1 and 1.57.
 Installation:
 
 Ubuntu 12.04:
+    
     apt-get install libboost-system-dev libboost-filesystem-dev libboost-serialization-dev libboost-graph-dev
 
 Or just install all Boost components by (package name: libboost-all-dev)
