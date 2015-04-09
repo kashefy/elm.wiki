@@ -6,7 +6,6 @@ Most dependencies may already be installed on your system. Some can be installed
 
 Tested with version version 2.4.9 and 3.0 (alpha)
 
-### Linux
     git clone https://github.com/Itseez/opencv.git
     cd opencv
     mkdir build
