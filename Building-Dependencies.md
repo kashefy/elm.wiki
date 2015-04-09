@@ -2,7 +2,7 @@ Most dependencies may already be installed on your system. Some can be installed
 
 # Required Dependencies
 
-## [OpenCV](http://opencv.org/), version 2.4.x or later
+## [OpenCV](http://opencv.org/)
 
 Tested with version version 2.4.9 and 3.0 (alpha)
 
@@ -14,6 +14,12 @@ Tested with version version 2.4.9 and 3.0 (alpha)
     cmake -DBUILD_SHARED_LIBS=OFF -DBUILD_DOCS=OFF -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_EXAMPLES=OFF -DBUILD_opencv_ts=OFF -DBUILD_opencv_gpu=OFF -DBUILD_opencv_java=OFF ..
     make -j2`
 
-* [Google Test framework](https://code.google.com/p/googletest/) (gtest), version 1.7 or later
-* [Boost Libraries](http://www.boost.org/), version 1.54.0 or later (components used: system, filesystem)
+* [Google Test framework](https://code.google.com/p/googletest/) (gtest)
+
+Tested primarily with version 1.7
+
+
+* [Boost Libraries](http://www.boost.org/)
+
+Tested primarily with 1.46 and 1.57
   
