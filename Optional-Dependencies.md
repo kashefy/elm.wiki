@@ -13,3 +13,10 @@ Adds the following features to your ELM build:
 Ubuntu 12.04:
     add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
     apt-get install libpcl-all
+
+
+## MATIO
+
+Adds:
+* MATLAB .mat file parser
+* importing [NYU Depth v2](http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html) dataset (RGB-D)
