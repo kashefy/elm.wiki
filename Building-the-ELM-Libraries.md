@@ -20,7 +20,7 @@ Configure and Build:
   
 We use cmake for configuring the build. This allows building for a variety of toolchains and IDEs and keeping the code independent of such.
   
-Example cmake configuration command if dependencies are install in the usual system paths (e.g. /usr/lib):
+Example cmake configuration command if dependencies are installed in the usual system paths (e.g. /usr/lib):
   
     cmake $SRC_DIR/elm
     make
@@ -30,6 +30,12 @@ Example cmake configuration command for when dependencies are in custom paths, o
     cmake -DGTEST_ROOT=<gtest build dir> -DOpenCV_DIR=<opencv build dir> -DBOOST_ROOT=<boost build dir> -DBoost_NO_SYSTEM_PATHS=ON $SRC_DIR/elm
   
     cmake -DGTEST_ROOT=~/src/gtest-1.7.0 -DOpenCV_DIR=~/build/opencv/share/ -DBOOST_ROOT=~/build/boost/boost_1_57_0/ -DBoost_NO_SYSTEM_PATHS=ON $SRC_DIR/elm
+
+Windows (MinGW):
+
+
+Windows (VC12 2013) incomplete:
+    cmake -G "NMake Makefiles" -DGTEST_ROOT=C:\src\gtest-1.7.0_msvc -DBOOST_ROOT=C:\build\boost_1_57_0_vc12 -DBoost_USE_STATIC_LIBS=ON -DBoost_USE_MULTITHREADED=ON -DOpenCV_DIR=C:\OpenCV249\opencv\build\OpenCVConfig.cmake -DWITH_PCL=OFF -DWITH_MATIO=OFF C:\src\elm_win\elm
 
 * How to run tests
 Build the run_unittests target and running the resulting executable binary runs the tests. Running the binary in a terminal displays test results.
