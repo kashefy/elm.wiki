@@ -40,7 +40,9 @@ Windows (VC12 2013) incomplete:
     cmake -G "NMake Makefiles" -DGTEST_ROOT=C:\src\gtest-1.7.0_msvc -DBOOST_ROOT=C:\build\boost_1_57_0_vc12 -DBoost_USE_STATIC_LIBS=ON -DBoost_USE_MULTITHREADED=ON -DOpenCV_DIR=C:\OpenCV249\opencv\build\OpenCVConfig.cmake -DWITH_PCL=OFF -DWITH_MATIO=OFF C:\src\elm
 
 * How to run tests
-Build the run_unittests target and running the resulting executable binary runs the tests. Running the binary in a terminal displays test results.
+
+Build the 'run_unittests' target and running the resulting executable binary runs the tests. Running the binary in a terminal displays test results.
 
 * Deployment instructions
+
 The installation step produces all artifacts to link against this framework.
