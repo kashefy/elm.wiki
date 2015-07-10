@@ -25,7 +25,7 @@ Adds:
 First we need to build HDF5 from source:
 
     cd ~/src
-    wget http://www.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.8.14.tar.gz
+    wget https://www.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8.14/src/hdf5-1.8.14.tar.gz
     tar -xzf hdf5-1.8.14.tar.gz
     cd hdf5-1.8.14
     mkdir ~/build/hdf5
