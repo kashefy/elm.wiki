@@ -24,6 +24,7 @@ Adds:
 
 First we need to build HDF5 from source:
 
+    sudo apt-get install gfortran fort77
     cd ~/src
     wget https://www.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8.14/src/hdf5-1.8.14.tar.gz
     tar -xzf hdf5-1.8.14.tar.gz
